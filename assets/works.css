@@ -1,20 +1,20 @@
 
-:root{--gold:#c8a657;--mauve:#735b8b}
+:root{--gold:#e11e34;--mauve:#e11e34}
 .work-masthead{min-height:clamp(480px,48vw,690px)!important}
-.jump-gallery{display:inline-flex;margin-top:24px;padding:13px 22px;border-radius:100px;background:linear-gradient(110deg,#eedcae,#c8a657);color:#111;font-weight:800}
+.jump-gallery{display:inline-flex;margin-top:24px;padding:13px 22px;border-radius:100px;background:linear-gradient(110deg,#e11e34,#e11e34);color:#111;font-weight:800}
 .works-page{background:#f8f7f6;color:#161616;padding:64px 0 110px;scroll-margin-top:12px}
 .works-lede{display:flex;justify-content:space-between;gap:22px;align-items:center;border-bottom:1px solid #dcd8d3;margin-bottom:32px;padding-bottom:21px;color:#5f5967;font-weight:700}
 .works-lede p{font-size:13px;max-width:650px;color:#666;margin:0}
 .work-gallery{background:#fff;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(18px,3vw,42px);align-items:center;padding:clamp(16px,3vw,34px);border-radius:25px;border:1px solid #e0dad5;box-shadow:0 18px 55px #17121e0c;margin-bottom:23px;overflow:hidden}
 .work-gallery:nth-of-type(2){background:linear-gradient(110deg,#fff,#f5f0f8)}
 .gallery-info h2{font-size:clamp(23px,3vw,40px);line-height:1.3;margin:10px 0}.gallery-info p{font-size:14px;color:#646064;line-height:1.8}
-.eyebrow{color:#735b8b;font-size:12px;font-weight:800;letter-spacing:.14em}
+.eyebrow{color:#e11e34;font-size:12px;font-weight:800;letter-spacing:.14em}
 .gallery-tools{display:flex;align-items:center;gap:14px;margin:25px 0}
 .gallery-arrow{width:45px;height:45px;background:#111;color:#fff;border:1px solid #222;border-radius:50%;font-size:20px;cursor:pointer;transition:.2s}
 .gallery-arrow:hover{background:var(--mauve);transform:translateY(-2px)}
 .gallery-counter{font-size:13px;font-weight:800;color:#534d58}
-.view-btn{display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(120deg,#e9d29b,#c8a657);border:0;color:#111;padding:13px 19px;min-width:165px;border-radius:30px;font-size:13px;font-weight:800;cursor:pointer;transition:.2s}
-.view-btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #c8a65750}
+.view-btn{display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(120deg,#e11e34,#e11e34);border:0;color:#111;padding:13px 19px;min-width:165px;border-radius:30px;font-size:13px;font-weight:800;cursor:pointer;transition:.2s}
+.view-btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #e11e3450}
 .gallery-stage{min-width:0;position:relative}
 .main-photo{display:flex;align-items:center;justify-content:center;width:100%;height:clamp(250px,29vw,405px);border:0;padding:12px;background:#f0f0f0;border-radius:17px;cursor:zoom-in;overflow:hidden}
 .main-photo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 18px #0002);transition:transform .35s}
@@ -32,11 +32,11 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 
 /* Editorial, interactive portfolio instead of numbered projects */
-.works-lede{border-top:2px solid #c8a657;padding-top:22px}
-.work-gallery{position:relative;border-radius:28px;box-shadow:0 24px 65px #231b3015;transition:transform .4s ease,box-shadow .4s ease}
-.work-gallery:hover{transform:translateY(-5px);box-shadow:0 30px 78px #231b3026}
+.works-lede{border-top:2px solid #e11e34;padding-top:22px}
+.work-gallery{position:relative;border-radius:28px;box-shadow:0 24px 65px #00000015;transition:transform .4s ease,box-shadow .4s ease}
+.work-gallery:hover{transform:translateY(-5px);box-shadow:0 30px 78px #00000026}
 .work-gallery:before{content:'VERQO STUDIO / SELECTED WORK';position:absolute;top:13px;inset-inline-end:24px;color:#998d9e;letter-spacing:.12em;font:700 9px Arial,sans-serif}
-.gallery-info .eyebrow{display:inline-flex;border:1px solid #d9c8a6;border-radius:999px;padding:6px 12px;color:#8b6a36;background:#faf6ed}
+.gallery-info .eyebrow{display:inline-flex;border:1px solid #e11e34;border-radius:999px;padding:6px 12px;color:#e11e34;background:#faf6ed}
 .gallery-info h2{font-size:clamp(28px,3.3vw,44px);letter-spacing:-.035em}
 .gallery-tools{border-top:1px solid #eae5e5;padding-top:21px}
 .gallery-stage{padding:6px;background:linear-gradient(130deg,#faf6ed,#f8f5fa);border-radius:20px}
