@@ -16,7 +16,9 @@ body{isolation:isolate} .brand-geometry{position:fixed;inset:0;pointer-events:no
 
 /* One full cycle covers both four-second frames. Start after the opening sequence. */
 #home .video-hero{height:auto;min-height:0;aspect-ratio:16/9}
-#home .brand-hero-image{position:absolute;inset:0;object-fit:contain}
+#home{width:100%;max-width:none;margin-inline:0;padding-inline:0}
+#home .video-hero{width:100%;max-width:none}
+#home .brand-hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 #home .banner-alternate{opacity:0}
 body:not(:has(#verqoIntro)) #home .banner-alternate{animation:banner-loop 8s ease-in-out -.64s infinite}
 @keyframes banner-loop{0%{opacity:1}8%,58%{opacity:0}66%,100%{opacity:1}}
