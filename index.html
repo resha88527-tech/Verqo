@@ -321,12 +321,13 @@ body.is-ar :is(h1,h2,h3,h4,h5,h6,.welcome-title,.title-lg,.hero-heading,.intro-w
 
 /* 2026 Verqo header: clean transparent overlay, white fixed state, minimal language type */
 :root{--verqo-accent:#43474f}
-.site-header{position:fixed!important;top:0;left:0;right:0;z-index:170;background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid transparent!important;box-shadow:none;transition:background .35s ease,box-shadow .35s ease,border-color .35s ease,backdrop-filter .35s ease}
+.site-header{position:fixed!important;top:0;left:0;right:0;z-index:170;background:rgba(0,0,0,.5)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid transparent!important;box-shadow:none;transition:background .35s ease,box-shadow .35s ease,border-color .35s ease,backdrop-filter .35s ease}
 .site-header.scrolled{background:rgba(255,255,255,.97)!important;backdrop-filter:blur(18px)!important;-webkit-backdrop-filter:blur(18px)!important;border-bottom:1px solid var(--verqo-accent)!important;box-shadow:0 5px 24px rgba(0,0,0,.055)}
 .site-header .header-row{direction:inherit}
 .site-header .brand{flex:0 0 auto;display:flex;align-items:center}
 .site-header .brand img{height:43px;max-width:160px;object-fit:contain}
 .site-header .nav{gap:clamp(14px,2vw,28px)}
+.site-header:not(.scrolled) .nav a{text-shadow:0 1px 3px rgba(0,0,0,.55)}
 .site-header .nav a{color:#fff;opacity:1;font-size:12px;font-weight:500;letter-spacing:0;transition:color .25s ease}
 .site-header .nav a:last-child{border:none!important;border-radius:0!important;padding:0!important;background:transparent!important}
 .site-header .nav a:hover,.site-header .nav a:last-child:hover{color:var(--verqo-accent)!important;background:transparent!important}
@@ -858,19 +859,18 @@ Verqo Studio — Where bold ideas become remarkable work.">
 <meta property="og:description" content="Creative identities and distinctive visuals that make brands stand out.
 Branding, digital content, web experiences, and design solutions.
 Verqo Studio — Where bold ideas become remarkable work.">
-<meta property="og:url" content="https://verqo-ai.vercel.app/">
-<meta property="og:image" content="https://i.postimg.cc/9XSpJjxd/hero-slide-3.png">
-<meta property="og:image:secure_url" content="https://i.postimg.cc/9XSpJjxd/hero-slide-3.png">
+<meta property="og:image" content="https://i.postimg.cc/k5DNtMgL/banner4.png">
+<meta property="og:image:secure_url" content="https://i.postimg.cc/k5DNtMgL/banner4.png">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="970">
-<meta property="og:image:height" content="563">
-<meta property="og:image:alt" content="Verqo Studio chrome identity — visual showcase">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Verqo Studio">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Verqo Studio">
 <meta name="twitter:description" content="Creative identities and distinctive visuals that make brands stand out.
 Branding, digital content, web experiences, and design solutions.
 Verqo Studio — Where bold ideas become remarkable work.">
-<meta name="twitter:image" content="https://i.postimg.cc/9XSpJjxd/hero-slide-3.png">
+<meta name="twitter:image" content="https://i.postimg.cc/k5DNtMgL/banner4.png">
 <!-- End social link preview -->
 <style>
 /* VERQO 2026 illustrated pricing and transparent terms */
@@ -947,6 +947,7 @@ Verqo Studio — Where bold ideas become remarkable work.">
 </style>
 <link rel="stylesheet" href="assets/brand-2026.css">
 <script defer src="assets/brand-2026.js"></script>
+<meta name="twitter:image:alt" content="Verqo Studio">
 </head>
 <body>
 
