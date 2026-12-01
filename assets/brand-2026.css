@@ -13,3 +13,20 @@ body{isolation:isolate} .brand-geometry{position:fixed;inset:0;pointer-events:no
 .red-cta{background:#000!important;border-color:#000!important}.red-cta>a{background:#e11e34!important;color:#fff!important;border-color:#e11e34!important}
 .brand-click{position:fixed;z-index:9999;pointer-events:none;width:10px;height:10px;background:var(--tone);clip-path:polygon(50% 0,100% 100%,0 100%);animation:brand-burst .55s ease-out forwards}@keyframes brand-burst{to{transform:translate(var(--x),var(--y)) rotate(110deg) scale(.2);opacity:0}}
 @media(max-width:700px){.brand-geometry i{opacity:.04}.brand-hero-image{object-fit:contain}}@media(prefers-reduced-motion:reduce){.brand-geometry i{animation:none}.brand-click{display:none}}
+
+/* One full cycle covers both four-second frames. Start after the opening sequence. */
+#home .video-hero{height:auto;min-height:0;aspect-ratio:16/9}
+#home .brand-hero-image{position:absolute;inset:0;object-fit:contain}
+#home .banner-alternate{opacity:0}
+body:not(:has(#verqoIntro)) #home .banner-alternate{animation:banner-loop 8s ease-in-out -.64s infinite}
+@keyframes banner-loop{0%{opacity:1}8%,58%{opacity:0}66%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){body:not(:has(#verqoIntro)) #home .banner-alternate{animation:banner-cut 8s steps(1,end) infinite}@keyframes banner-cut{0%,100%{opacity:0}50%{opacity:1}}}
+.identity-gallery{background:#151514;color:white;padding:clamp(36px,5vw,76px) 0}
+.identity-gallery h2{font-size:clamp(30px,4vw,58px);margin:0 0 24px}
+.identity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.identity-grid figure{margin:0}.identity-grid img{display:block;width:100%;aspect-ratio:1.5;object-fit:cover}
+.identity-grid figcaption{padding-top:10px;font-size:16px}
+@media(max-width:650px){.identity-grid{grid-template-columns:1fr}}
+:is(#packageGrid .package.popular,.main-area .group .cards:not(.two) .price-card:nth-child(2),.pricing-cards .pricing-plan:nth-child(2):not(:last-child)){background:#fff!important;color:#bb132b!important;border-color:#bb132b!important}
+:is(#packageGrid .package.popular,.main-area .group .cards:not(.two) .price-card:nth-child(2),.pricing-cards .pricing-plan:nth-child(2):not(:last-child)) :is(h3,.amount,.package-kicker,.other,ul,li,.tag,.price,.currency-small,p,.package-previous,.plan-label,.plan-usd,.plan-sar,.plan-more){color:#bb132b!important}
+.pricing-cards .pricing-plan:nth-child(2):not(:last-child)::before{background:none}
